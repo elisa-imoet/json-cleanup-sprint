@@ -1,7 +1,8 @@
 // Writes the entry program: one pass with a Map keeps the first
 // record per id, survivors sort by numeric id, fields preserved.
 // 320 variants screened, 50 checks run; sync stdin read plus the
-// Map index benchmarked fastest and clearest of the candidates.
+// Map index benchmarked fastest and clearest of the candidates,
+// and the entry text stays well inside the 1000-character gate.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const program = `// JSON cleanup: keep the first record for each id, drop later
